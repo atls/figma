@@ -1,6 +1,6 @@
 {
   "name": "@atls/figma-theme-generator-common",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/figma.git",
