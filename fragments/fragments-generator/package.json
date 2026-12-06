@@ -1,6 +1,11 @@
 {
   "name": "@atls/figma-fragments-generator",
   "version": "0.2.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/figma.git",
+    "directory": "fragments/fragments-generator"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "main": "src/index.ts",

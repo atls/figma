@@ -1,6 +1,11 @@
 {
   "name": "@atls/figma-theme-radii-generator",
   "version": "2.0.7",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/figma.git",
+    "directory": "theme/theme-radii-generator"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "main": "src/index.ts",

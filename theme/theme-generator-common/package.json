@@ -1,6 +1,11 @@
 {
   "name": "@atls/figma-theme-generator-common",
   "version": "1.0.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/figma.git",
+    "directory": "theme/theme-generator-common"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "main": "src/index.ts",
